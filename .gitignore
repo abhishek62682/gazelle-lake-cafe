@@ -1,0 +1,156 @@
+.DS_Store
+.claude/
+.vercel
+
+# originals the site does not use (kept on disk)
+/assets/download (1).svg
+/assets/download (10).svg
+/assets/download (11).svg
+/assets/download (12).svg
+/assets/download (13).svg
+/assets/download (14).svg
+/assets/download (15).svg
+/assets/download (16).svg
+/assets/download (17).svg
+/assets/download (18).svg
+/assets/download (19).svg
+/assets/download (2).svg
+/assets/download (20).svg
+/assets/download (21).svg
+/assets/download (22).svg
+/assets/download (23).svg
+/assets/download (24).svg
+/assets/download (25).svg
+/assets/download (26).svg
+/assets/download (27).svg
+/assets/download (28).svg
+/assets/download (3).svg
+/assets/download (4).svg
+/assets/download (5).svg
+/assets/download (6).svg
+/assets/download (7).svg
+/assets/download (8).svg
+/assets/download (9).svg
+/assets/download.svg
+/assets/imgi_105_qClAiaBnjbFnE2AZ7g9oQxuF0.png
+/assets/imgi_106_qClAiaBnjbFnE2AZ7g9oQxuF0.png
+/assets/imgi_107_qClAiaBnjbFnE2AZ7g9oQxuF0.png
+/assets/imgi_108_qClAiaBnjbFnE2AZ7g9oQxuF0.png
+/assets/imgi_109_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_110_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_111_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_112_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_114_9UdcTL3hjYKW5AWaMKS26n70Crg.svg
+/assets/imgi_115_EqIsX9Cmd6lPfhs4lDa0QdmmY.png
+/assets/imgi_116_EqIsX9Cmd6lPfhs4lDa0QdmmY.png
+/assets/imgi_117_EqIsX9Cmd6lPfhs4lDa0QdmmY.png
+/assets/imgi_118_wOUGLUmpNI3oLqBA6Gjkhz2Y8.png
+/assets/imgi_119_ozqciDiynFfqiJV68j6fS91uKzo.png
+/assets/imgi_11_bYAL5lFKqXIjNRT9MmW7iHqbtv8.png
+/assets/imgi_121_6VLKlFKL0GMat0YYTAuom5HmLQ.png
+/assets/imgi_124_jrk1fP2S6vJf98jOVtQRJjBG0Q.png
+/assets/imgi_125_jrk1fP2S6vJf98jOVtQRJjBG0Q.png
+/assets/imgi_127_Lmn52damkwg5NkZtM5ObbLoiuU.png
+/assets/imgi_128_Lmn52damkwg5NkZtM5ObbLoiuU.png
+/assets/imgi_129_Lmn52damkwg5NkZtM5ObbLoiuU.png
+/assets/imgi_12_fn5HFWMFUScmE3ExkRJFFwJra5k.png
+/assets/imgi_130_S4dQkWYkS5z9ZE94e7ZBU55eNrs.png
+/assets/imgi_131_S4dQkWYkS5z9ZE94e7ZBU55eNrs.png
+/assets/imgi_132_kfhcOvClYjW8dxYLpmdlrSwcsI.png
+/assets/imgi_134_5qbpsb3OarXS4Ldc7dRiZmzBVXA.png
+/assets/imgi_136_zeuj7Glau3Eo9r5eslNK0M7y5VY.png
+/assets/imgi_137_zeuj7Glau3Eo9r5eslNK0M7y5VY.png
+/assets/imgi_138_DqGHPr6mFBbQsnktwlLrJMirGA.png
+/assets/imgi_13_jrk1fP2S6vJf98jOVtQRJjBG0Q.png
+/assets/imgi_140_68ZVWugtqGMvptCZTO1eJnjogs.png
+/assets/imgi_142_KpvDFnlNTNqjGY05G4cOZkq1X8.png
+/assets/imgi_144_29t3qgTFBuLSv3BYOpAkmZOQpMQ.png
+/assets/imgi_145_29t3qgTFBuLSv3BYOpAkmZOQpMQ.png
+/assets/imgi_147_UVVOhV9GUQv7YBkETh4vnb8BQKA.png
+/assets/imgi_148_UVVOhV9GUQv7YBkETh4vnb8BQKA.png
+/assets/imgi_150_NQ1EdH6OX7E9He010ZkAE2nOSgE.png
+/assets/imgi_151_NQ1EdH6OX7E9He010ZkAE2nOSgE.png
+/assets/imgi_152_NQ1EdH6OX7E9He010ZkAE2nOSgE.png
+/assets/imgi_153_UKfhecboDK2H6IfQsVtIDog.png
+/assets/imgi_154_UKfhecboDK2H6IfQsVtIDog.png
+/assets/imgi_156_iEVXinyVgfXM7lLZYxP2hT04YM.png
+/assets/imgi_157_iEVXinyVgfXM7lLZYxP2hT04YM.png
+/assets/imgi_158_iEVXinyVgfXM7lLZYxP2hT04YM.png
+/assets/imgi_159_6QaBy0jriNBBzNmHS53Ag2uFfZI.png
+/assets/imgi_160_6QaBy0jriNBBzNmHS53Ag2uFfZI.png
+/assets/imgi_163_f36uv8LOYvng0ZOqaiqkCeXho.png
+/assets/imgi_164_8TBwKxxKRpxQQzaCLVWw1I3tFI.png
+/assets/imgi_165_GRa3Xii8iRtmQesMuCk3H2Y665k.png
+/assets/imgi_166_GRa3Xii8iRtmQesMuCk3H2Y665k.png
+/assets/imgi_168_aLbHFHYwPM0UdYGNJ25BoV1sA.png
+/assets/imgi_169_aLbHFHYwPM0UdYGNJ25BoV1sA.png
+/assets/imgi_170_aLbHFHYwPM0UdYGNJ25BoV1sA.png
+/assets/imgi_171_aLbHFHYwPM0UdYGNJ25BoV1sA.png
+/assets/imgi_172_oYBJGBIKxZ84Rm8KSB6i2Wxg.png
+/assets/imgi_173_oYBJGBIKxZ84Rm8KSB6i2Wxg.png
+/assets/imgi_175_kW6xtEmIg1R4iNCphJ2VDhVIgM.png
+/assets/imgi_177_5XebJcpk5O2zxlxZpHRy98IadY.png
+/assets/imgi_179_RGhgg1b9V0z58eI4Qymsz5MXVg.png
+/assets/imgi_181_L3UlJ4EektwqMA5KyB1E6Ykpk0.png
+/assets/imgi_183_ci5dVSC4FkXNpWr3CXvspWth0Mg.png
+/assets/imgi_184_ci5dVSC4FkXNpWr3CXvspWth0Mg.png
+/assets/imgi_185_ci5dVSC4FkXNpWr3CXvspWth0Mg.png
+/assets/imgi_186_ci5dVSC4FkXNpWr3CXvspWth0Mg.png
+/assets/imgi_187_hozZjg1kP1A9hyIRZwl42KTVcE.png
+/assets/imgi_188_5vDHLkUPX0blioYx6qGi1cZydM.png
+/assets/imgi_18_kfhcOvClYjW8dxYLpmdlrSwcsI.png
+/assets/imgi_19_5qbpsb3OarXS4Ldc7dRiZmzBVXA.png
+/assets/imgi_23_DqGHPr6mFBbQsnktwlLrJMirGA.png
+/assets/imgi_24_68ZVWugtqGMvptCZTO1eJnjogs.png
+/assets/imgi_25_KpvDFnlNTNqjGY05G4cOZkq1X8.png
+/assets/imgi_26_29t3qgTFBuLSv3BYOpAkmZOQpMQ.png
+/assets/imgi_27_UVVOhV9GUQv7YBkETh4vnb8BQKA.png
+/assets/imgi_29_UKfhecboDK2H6IfQsVtIDog.png
+/assets/imgi_31_6QaBy0jriNBBzNmHS53Ag2uFfZI.png
+/assets/imgi_32_EyMLbnDwKj9sh2LibK19y2OlY.png
+/assets/imgi_35_GRa3Xii8iRtmQesMuCk3H2Y665k.png
+/assets/imgi_39_vncePOQ5fQS4wZCfvUqOnuh47lY.png
+/assets/imgi_3_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_40_kW6xtEmIg1R4iNCphJ2VDhVIgM.png
+/assets/imgi_41_5XebJcpk5O2zxlxZpHRy98IadY.png
+/assets/imgi_42_RGhgg1b9V0z58eI4Qymsz5MXVg.png
+/assets/imgi_43_L3UlJ4EektwqMA5KyB1E6Ykpk0.png
+/assets/imgi_50_hozZjg1kP1A9hyIRZwl42KTVcE.png
+/assets/imgi_51_5vDHLkUPX0blioYx6qGi1cZydM.png
+/assets/imgi_52_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_53_EqIsX9Cmd6lPfhs4lDa0QdmmY.png
+/assets/imgi_54_jrk1fP2S6vJf98jOVtQRJjBG0Q.png
+/assets/imgi_55_Lmn52damkwg5NkZtM5ObbLoiuU.png
+/assets/imgi_56_29t3qgTFBuLSv3BYOpAkmZOQpMQ.png
+/assets/imgi_57_UVVOhV9GUQv7YBkETh4vnb8BQKA.png
+/assets/imgi_58_NQ1EdH6OX7E9He010ZkAE2nOSgE.png
+/assets/imgi_59_6QaBy0jriNBBzNmHS53Ag2uFfZI.png
+/assets/imgi_60_GRa3Xii8iRtmQesMuCk3H2Y665k.png
+/assets/imgi_61_aLbHFHYwPM0UdYGNJ25BoV1sA.png
+/assets/imgi_62_qClAiaBnjbFnE2AZ7g9oQxuF0.png
+/assets/imgi_63_ylHqiJ8uq8t9B708BU99kYmeIK0.png
+/assets/imgi_64_EqIsX9Cmd6lPfhs4lDa0QdmmY.png
+/assets/imgi_65_jrk1fP2S6vJf98jOVtQRJjBG0Q.png
+/assets/imgi_66_Lmn52damkwg5NkZtM5ObbLoiuU.png
+/assets/imgi_67_S4dQkWYkS5z9ZE94e7ZBU55eNrs.png
+/assets/imgi_68_kfhcOvClYjW8dxYLpmdlrSwcsI.png
+/assets/imgi_69_5qbpsb3OarXS4Ldc7dRiZmzBVXA.png
+/assets/imgi_6_EqIsX9Cmd6lPfhs4lDa0QdmmY.png
+/assets/imgi_70_zeuj7Glau3Eo9r5eslNK0M7y5VY.png
+/assets/imgi_71_DqGHPr6mFBbQsnktwlLrJMirGA.png
+/assets/imgi_72_68ZVWugtqGMvptCZTO1eJnjogs.png
+/assets/imgi_73_KpvDFnlNTNqjGY05G4cOZkq1X8.png
+/assets/imgi_74_29t3qgTFBuLSv3BYOpAkmZOQpMQ.png
+/assets/imgi_75_UVVOhV9GUQv7YBkETh4vnb8BQKA.png
+/assets/imgi_76_NQ1EdH6OX7E9He010ZkAE2nOSgE.png
+/assets/imgi_77_UKfhecboDK2H6IfQsVtIDog.png
+/assets/imgi_78_iEVXinyVgfXM7lLZYxP2hT04YM.png
+/assets/imgi_79_GRa3Xii8iRtmQesMuCk3H2Y665k.png
+/assets/imgi_80_oYBJGBIKxZ84Rm8KSB6i2Wxg.png
+/assets/imgi_81_kW6xtEmIg1R4iNCphJ2VDhVIgM.png
+/assets/imgi_82_5XebJcpk5O2zxlxZpHRy98IadY.png
+/assets/imgi_83_RGhgg1b9V0z58eI4Qymsz5MXVg.png
+/assets/imgi_84_L3UlJ4EektwqMA5KyB1E6Ykpk0.png
+/assets/imgi_85_ci5dVSC4FkXNpWr3CXvspWth0Mg.png
+/assets/imgi_9_yRZgl8mMsu7qfIOHjCx9loSVc.png
+/assets/logo/gazelle-lake-original.jpg

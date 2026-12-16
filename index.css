@@ -1,0 +1,53 @@
+/* Additions on top of the per-page styles in css/ */
+
+/* Gazelle Lake logo (replaces the reference logo) */
+a.gl-logo { display: flex !important; align-items: center; justify-content: center; width: auto !important; height: auto !important; }
+a.gl-logo img { display: block; height: 46px; width: auto; max-width: none; }
+@media (max-width: 809.98px) { a.gl-logo img { height: 40px; } }
+
+/* Rolling link labels */
+.gl-roll-host:hover .gl-roll span { transform: translateY(-1.2em) !important; }
+
+/* Mobile menu */
+.gl-drop { position: absolute; z-index: 100; transform-origin: 50% 0; opacity: 0; transform: translateY(-10px) scale(.96); pointer-events: none; transition: opacity .25s ease, transform .4s cubic-bezier(.22, 1, .36, 1); }
+.gl-drop.gl-open { opacity: 1; transform: none; pointer-events: auto; }
+.gl-drop > div { box-shadow: 0 10px 20px rgba(0, 0, 0, .05); background-color: rgb(243, 239, 234); border-radius: 24px; }
+.gl-drop p.gl-eyebrow { margin: 0; opacity: .64; font: 500 16px/1.2em Akshar, sans-serif; text-transform: uppercase; color: rgb(126, 65, 36); }
+.gl-drop a { text-decoration: none; }
+.gl-drop .gl-roll { display: flex; overflow: hidden; margin: 0; font: 700 20px/1.2em Akshar, sans-serif; text-transform: uppercase; color: rgb(126, 65, 36); text-shadow: 0 1.2em 0 rgb(126, 65, 36); white-space: pre; }
+.gl-drop .gl-roll span { display: block; }
+.gl-mobile { position: absolute; left: 0; right: 0; top: 100%; }
+.gl-mobile > div { border-radius: 16px; width: 100%; box-sizing: border-box; }
+.gl-mobile .gl-roll { font-size: 24px; }
+
+/* FAQ and tabs */
+.gl-faq { cursor: pointer; overflow: hidden; }
+[data-framer-name="Menu Tab"] [tabindex] { cursor: pointer; }
+
+/* Ticker */
+[data-framer-name="Ticker Sections"] ul { will-change: transform; }
+
+/* Contact form feedback */
+.gl-note { margin: 12px 0 0; font: 500 16px/1.4 Akshar, sans-serif; color: rgb(126, 65, 36); }
+
+/* Without JavaScript everything stays visible; hidden states are applied by main.js */
+
+/* Mobile menu layout */
+.gl-drop .framer-gbRAy { display: flex; flex-flow: row; align-items: flex-start; gap: 64px; padding: 32px; width: max-content; }
+.gl-drop .framer-5g90v2, .gl-drop .framer-15s4mna { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.gl-drop .framer-i3dvv9, .gl-drop .framer-fiurdo { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.gl-mobile .framer-gbRAy { flex-direction: column; gap: 24px; padding: 24px; width: 100%; }
+a.gl-logo-footer img { height: 68px; }
+@media (max-width: 809.98px) { a.gl-logo-footer img { height: 48px; } }
+
+/* Footer colour continues past the end of the page, so no light strip shows below it */
+html { background: rgb(119, 67, 42); overscroll-behavior-y: none; }
+body { margin: 0; }
+.gl-credit { margin-top: 6px !important; }
+
+/* Address, phone and map links keep the surrounding text style */
+a.gl-link { color: inherit; text-decoration: none; }
+a.gl-link:hover { text-decoration: underline; }
+
+/* Footer sits on a dark background */
+[data-framer-name="Footer Wrapper"] .gl-note { color: rgb(243, 239, 234); }
