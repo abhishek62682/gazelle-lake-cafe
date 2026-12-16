@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gazelle Lake — Specialty Coffee</title>
+<meta name="description" content="Gazelle Lake specialty coffee. Slow mornings, carefully brewed cups.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="intro" aria-hidden="true">
+  <svg viewBox="0 0 200 60"><path class="draw" d="M5 22q24-16 48 0t48 0 48 0 46 0M25 42q19-12 38 0t38 0 38 0 36 0"/></svg>
+</div>
+
+<header class="nav">
+  <a href="#top" class="brand"><img src="../assets/logo/logo-brown.png" alt="Gazelle Lake Specialty Coffee"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav>
+    <a href="#story">Story</a>
+    <a href="#pours">Pours</a>
+    <a href="#ritual">Ritual</a>
+    <a href="#visit" class="pill">Visit us</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-sun" data-speed="0.35"></div>
+  <h1 class="split">Still water. Slow coffee.</h1>
+  <p class="lede reveal">A quiet place to pause, with cups brewed one at a time.</p>
+  <a href="#pours" class="pill reveal">See what we pour</a>
+  <svg class="land" viewBox="0 0 1440 340" preserveAspectRatio="none" aria-hidden="true">
+    <path data-speed="0.18" fill="#c9a577" d="M0 150Q240 60 520 130T1050 110T1440 90V420H0Z"/>
+    <path data-speed="0.09" fill="#5f7f7a" d="M0 200Q300 160 700 210T1440 180V420H0Z"/>
+    <g class="ripples" fill="none" stroke="#f6efe2" stroke-width="2" stroke-linecap="round" opacity=".55">
+      <path d="M120 240q40-12 80 0t80 0M620 265q40-12 80 0t80 0t80 0M1090 232q40-12 80 0t80 0"/>
+    </g>
+    <path fill="#35170a" d="M0 300Q360 250 760 305T1440 285V420H0Z"/>
+  </svg>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Single origin</span><i></i><span>Hand poured</span><i></i><span>Unhurried</span><i></i><span>Freshly ground</span><i></i>
+</div></div>
+
+<section id="story" class="story">
+  <p class="eyebrow">Our story</p>
+  <p class="scrub">A gazelle stops at the water only when it feels safe. We wanted a room that feels like that: calm, warm, and in no rush at all. Come in, sit by the window, and let the first sip take its time.</p>
+</section>
+
+<section id="pours" class="pours">
+  <div class="pin">
+    <div class="pours-head">
+      <p class="eyebrow">What we pour</p>
+      <h2>Five ways to <em>slow down</em></h2>
+    </div>
+    <div class="rail">
+      <article style="--bg:#e7d3b3;--liquid:#3d1c0c;--h:.42"><div class="cup"><b></b></div><h3>Espresso</h3><p>Short, dense and syrupy.</p></article>
+      <article style="--bg:#cfdcd4;--liquid:#c99a6b;--h:.82"><div class="cup"><b></b></div><h3>Flat white</h3><p>Silky milk over a double shot.</p></article>
+      <article style="--bg:#efd9c8;--liquid:#8a4b24;--h:.7"><div class="cup"><b></b></div><h3>Pour over</h3><p>Clear, bright, brewed by hand.</p></article>
+      <article style="--bg:#ddd6c2;--liquid:#5a2a12;--h:.9"><div class="cup cold"><b></b></div><h3>Cold brew</h3><p>Steeped long, served over ice.</p></article>
+      <article style="--bg:#d8e0c6;--liquid:#8ea35a;--h:.76"><div class="cup"><b></b></div><h3>Matcha latte</h3><p>Grassy, soft and gently sweet.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="ritual" class="ritual">
+  <p class="eyebrow">The ritual</p>
+  <h2 class="split">From bean to cup</h2>
+  <div class="stack">
+    <article style="--c:#5f7f7a"><span>01</span><h3>Choose</h3><p>We taste before we buy, and keep the list short.</p></article>
+    <article style="--c:#a4603a"><span>02</span><h3>Grind</h3><p>Each dose is ground when you order it, never before.</p></article>
+    <article style="--c:#35170a"><span>03</span><h3>Pour</h3><p>Water, time and a steady hand. Then it is yours.</p></article>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <img class="reveal mark" src="../assets/logo/logo-cream.png" alt="Gazelle Lake">
+  <h2 class="split">Meet us by the lake</h2>
+  <p class="reveal">Address and opening hours coming soon.</p>
+</section>
+
+</main>
+
+<footer>© <span id="year"></span> Gazelle Lake Specialty Coffee</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

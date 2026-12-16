@@ -49,7 +49,8 @@
     const el = en.target; appearIO.unobserve(el);
     const from = JSON.parse(el.dataset.appear), c = config(el);
     const s = spring(400, c.damping || 70);
-    const delay = ((c.delay || 0) + (c.stagger ? c.stagger * ([...el.parentNode.children].indexOf(el) % 4) : 0)) * 1000;
+    // 0.6x of the reference timing so content is readable sooner
+    const delay = 500 * ((c.delay || 0) + (c.stagger ? c.stagger * ([...el.parentNode.children].indexOf(el) % 4) : 0));
     el.style.opacity = el.dataset.opacity || '';
     const end = +getComputedStyle(el).opacity;
     const frames = s.values.map(p => {
@@ -58,11 +59,11 @@
       if (from.s != null) f.scale = String(from.s + (1 - from.s) * p);
       return f;
     });
-    const opts = { duration: s.duration, delay, fill: 'backwards' };
+    const opts = { duration: s.duration * .6, delay, fill: 'backwards' };
     // translate/scale are added on top of scroll and loop motion
     el.animate(frames.map(({ opacity }) => ({ opacity })), opts);
     el.animate(frames.map(({ translate, scale }) => scale ? { translate, scale } : { translate }), { ...opts, composite: 'add' });
-  }), { threshold: 0 });
+  }), { threshold: 0, rootMargin: '0px 0px 120px 0px' });
 
   if (!reduced) $$('[data-appear]').forEach(el => {
     el.dataset.opacity = el.style.opacity;
