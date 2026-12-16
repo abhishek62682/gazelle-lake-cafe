@@ -5,7 +5,6 @@
 # originals the site does not use (kept on disk)
 assets/*
 !assets/web/
-!assets/fonts/
 !assets/logo/
 !assets/images/
 assets/images/*
